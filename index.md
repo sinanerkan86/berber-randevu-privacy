@@ -89,7 +89,7 @@ website or by email; see [how to delete your account](delete-account).
 Your name, email address, phone number and password are removed or anonymised; your photos, favourites,
 notifications and booking notes are deleted; upcoming bookings are cancelled. What remains: past
 bookings without your identity (for the shop's records and commission), your consent records (as proof of
-consent), and email delivery records, which are deleted on request.
+consent), and email delivery records without your address.
 
 A shop manager's account is closed by email, because the shop must first be handed over or closed.
 
@@ -203,7 +203,7 @@ yapabilirsiniz; bkz. [hesap silme](delete-account).
 Adınız, e-posta adresiniz, telefonunuz ve şifreniz silinir veya anonim hale getirilir; fotoğraflarınız,
 favorileriniz, bildirimleriniz ve randevu notlarınız silinir; yaklaşan randevularınız iptal edilir. Kalanlar:
 kimliğinizden arındırılmış geçmiş randevular (dükkanın kayıtları ve komisyon için), onay kayıtlarınız (onayın
-ispatı için) ve talebiniz üzerine silinen e-posta gönderim kayıtları.
+ispatı için) ve adresiniz çıkarılmış e-posta gönderim kayıtları.
 
 Dükkan yöneticisi hesabı e-postayla kapatılır, çünkü önce dükkanın devredilmesi veya kapatılması gerekir.
 

@@ -18,7 +18,7 @@ sil" konusuyla yazın. Talep en geç 30 gün içinde tamamlanır.
 cihaz anahtarları ve randevu notları. Yaklaşan randevular iptal edilir.
 
 **Kalanlar:** kimliğinizden arındırılmış geçmiş randevular (dükkan kayıtları ve komisyon için), onay kayıtları
-(onayın ispatı için) ve e-posta gönderim kayıtları (e-postayla isterseniz bunlar da silinir). Yedekler yaklaşık
+(onayın ispatı için) ve adresiniz çıkarılmış e-posta gönderim kayıtları. Yedekler yaklaşık
 5 hafta içinde yenilenir.
 
 **Hesabı silmeden veri silme:** fotoğraflarınızı ve favorilerinizi uygulamadan tek tek silebilir, diğer veriler için
@@ -45,7 +45,7 @@ my Berber Randevu account". Requests are completed within 30 days.
 and booking notes. Upcoming bookings are cancelled.
 
 **Kept:** past bookings without your identity (shop records and commission), consent records (proof of consent)
-and email delivery records (also deleted if you ask by email). Backups are replaced within about 5 weeks.
+and email delivery records without your address. Backups are replaced within about 5 weeks.
 
 **Deleting data without closing the account:** remove photos and favourites one by one in the app; for other data,
 write to the address above.
